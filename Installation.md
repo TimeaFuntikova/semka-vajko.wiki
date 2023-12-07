@@ -8,15 +8,15 @@ It's possible to clone [this Repository](https://github.com/TimeaFuntikova/semka
 
 **List of recommended software to be download and installed:**
 
-##Front-end
+## Front-end
 
-###Spring/Spring Boot
+### Spring/Spring Boot
 - application that support the back-end development process and enables to connection to the database and its relations management
 
-###Java SDK 17 (version 17 or higher)
+### Java SDK 17 (version 17 or higher)
 - this app has been developed on JAVA v. 17
 
-###IDE for mananging the code
+### IDE for mananging the code
 - this app has been developed in PHPstorm on client's side, also WEBstorm could be used.
 
 ### Svelte plugin 
@@ -27,24 +27,24 @@ It's possible to clone [this Repository](https://github.com/TimeaFuntikova/semka
  - used rollup-plugin-s libraries to run .js files
 
 
-##Back-end
+## Back-end
 
 ### Docker
 - supports containerizations, needed for database run
 - logs actions, runs the database
 - file for cinfiguration in the client's side project in the file `docker-compose.yml`
 
-###DBeaver
+### DBeaver
 - optional: for database organizing and viewing data
 
-###IDE for mananging the code
+### IDE for mananging the code
 - IntelliJ IDEA
 
 ### Spring
 - Spring boot on back-end side, supports runnig the application, creates the connection to the database and supports all the db transactions.
 - needed Java SDK or higher to run. 
 
-###JAVA
+### JAVA
 - used Java SDK 17 for development
 
 
