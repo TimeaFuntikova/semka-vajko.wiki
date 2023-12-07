@@ -1,1 +1,0 @@
-Official documentation to VAII semestral project.
